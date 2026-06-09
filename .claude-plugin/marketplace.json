@@ -1,0 +1,20 @@
+{
+  "name": "kora-music-prod",
+  "owner": {
+    "name": "TheDigitalGriot",
+    "url": "https://github.com/TheDigitalGriot"
+  },
+  "metadata": {
+    "description": "Kora — high-fidelity YouTube audio acquisition for music production: download, tag, organize, and optionally stem-split into the RVC/ComfyUI pipeline.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "kora-music-prod",
+      "source": "./",
+      "description": "Grab high-quality audio from YouTube with yt-dlp (WAV/FLAC/MP3), tag it, and file it in your music library. Use when the user wants to download, rip, grab, or source a song/sample/track/acapella/instrumental from YouTube for production, sampling, or remixing. Optional --stems hook splits stems via Lalal.ai for the voice-conversion/generative pipeline.",
+      "category": "productivity",
+      "homepage": "https://github.com/TheDigitalGriot/kora-music-prod"
+    }
+  ]
+}

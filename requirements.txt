@@ -1,0 +1,6 @@
+# kora-music-prod dependencies
+yt-dlp>=2024.0.0      # YouTube audio extraction (pulls the original Opus/AAC stream)
+mutagen>=1.47.0       # metadata tagging (ID3 / FLAC / WAV)
+requests>=2.31.0      # Lalal.ai API (only used by the optional --stems hook)
+# ffmpeg is also required (system binary) for transcoding to WAV/FLAC/MP3.
+# Windows: winget install Gyan.FFmpeg   |   macOS: brew install ffmpeg

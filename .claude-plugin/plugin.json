@@ -1,0 +1,10 @@
+{
+  "name": "kora-music-prod",
+  "version": "0.1.0",
+  "description": "High-fidelity YouTube audio acquisition for music production — yt-dlp grabs the original stream and transcodes to WAV/FLAC/MP3, tags it, and files it in your library. Optional --stems hook routes the track into Lalal.ai stem-splitting for the RVC/ComfyUI pipeline.",
+  "author": { "name": "TheDigitalGriot" },
+  "homepage": "https://github.com/TheDigitalGriot/kora-music-prod",
+  "repository": "https://github.com/TheDigitalGriot/kora-music-prod",
+  "license": "MIT",
+  "keywords": ["music", "youtube", "yt-dlp", "audio", "sampling", "music-production", "stems", "wav", "flac"]
+}
